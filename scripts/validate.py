@@ -44,7 +44,7 @@ CATEGORIES = ("tasks", "docs", "crm", "scheduling", "chat", "files")
 MAX_DESCRIPTION = 120
 # A word that reads like a tool name: verb_object.
 TOOL_LIKE = re.compile(
-    r"\b(?:read|list|search|create|edit|get|use|write|set|move|delete|add|check|digest|upcoming|remember|draft|speaker|rewrite|rename)_[a-z_]+\b"
+    r"\b(?:read|list|search|create|edit|get|use|write|set|move|delete|add|check|digest|upcoming|remember|draft|speaker|rewrite|rename|tag|translate)_[a-z_]+\b"
 )
 
 
@@ -203,7 +203,10 @@ def check_skill(folder: Path, tools: set[str], connections: set[str]) -> list[st
     listed = [t.strip() for t in meta.get("tools", "").split(",") if t.strip()]
     for t in listed:
         prefix, _, tool = t.partition("__")
-        if not tool or prefix not in required:
+        if not tool:
+            if t not in tools:
+                out.append(f"{where}: tools lists {t}, which is not a tool in SPEC.md")
+        elif prefix not in required:
             out.append(f"{where}: tools lists {t}, which is not a tool of a connection in requires")
     # Services name tools in every style — add-tasks, createJiraIssue,
     # save_issue — so the tool part takes letters, digits, _ and -; a

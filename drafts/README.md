@@ -6,7 +6,8 @@ The app never lists them.
 
 | Skill | What goes wrong on the local model |
 |---|---|
-| *(none waiting)* | follow-up-email passed in October 2026 once the app kept a draft that could not be sent as it stands from reaching the user (`draft_email` refuses placeholders, transcript labels, empty sections, the user's own address and addresses not invited). |
+| [auto-find-tags](auto-find-tags/SKILL.md) | Not run yet: written for `list_tags` and `tag_meeting` (app 0.66.1). Qualify on a meeting with a fitting tag, one with none that fits, and a vault with no tags. |
+| *(earlier)* | follow-up-email passed in October 2026 once the app kept a draft that could not be sent as it stands from reaching the user (`draft_email` refuses placeholders, transcript labels, empty sections, the user's own address and addresses not invited). |
 
 These were written for the connections added in October 2026 and have not run
 against a live account yet. Each tool name comes from the service's own source
