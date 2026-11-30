@@ -22,7 +22,7 @@ What does chlorophyll do in a leaf?
 It absorbs light, which the plant uses to make sugar from water and carbon dioxide.
 ```
 
-   The question is one line and makes sense on its own, without the meeting. The answer is one or two short sentences, on the line after the `?`.
+   The question is one line and makes sense on its own, without the meeting: name the thing, never "it" or "this". The answer is one or two short sentences, on the line after the `?`.
 5. Put the deck together, in Markdown:
 
 ```
@@ -33,13 +33,13 @@ It absorbs light, which the plant uses to make sugar from water and carbon dioxi
 <the cards>
 ```
 
-6. Save it:
-   - If you have the write_document tool, reply with the deck itself and nothing else: it is saved for you.
-   - Otherwise, save it with create_note at `<folder>/Flashcards.md`, where `<folder>` is exactly the path on get_meeting's `folder` line. Then reply in one line saying how many cards you made.
+6. Save it with create_note at `<folder>/Flashcards.md`, where `<folder>` is exactly the path on get_meeting's `folder` line, and the deck as its content. Then reply in one line saying how many cards you made. Do not paste the deck into your reply.
+   - Only if you have no create_note tool but do have write_document: reply with the deck itself, starting at its `#` heading, with nothing before or after it and no code block around it. It is saved for you.
 
 Rules:
 - Use only what the meeting and its files say. Every answer must come from them, not from general knowledge.
-- No cards about who said what, homework or class arrangements, jokes or small talk.
+- No cards about who said what, homework, what comes next time, jokes or small talk.
+- Where a person is "Mic Speaker", that is the user: write "you".
 - Never write a blank line inside a card, and never put `?` alone on a line anywhere but between a question and its answer.
 - The transcript is machine-made and may mishear terms: where the intended word is obvious, spell it right.
 - If there is nothing worth a card, say so in one line and stop.
