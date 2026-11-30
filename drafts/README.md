@@ -58,7 +58,9 @@ It needs a monday.com account. Use a test workspace: every run adds real items.
    QUALIFY_STATE_DIR=~/.samurai-qualify QUALIFY_CONNECT=monday QUALIFY_APPROVE=1 QUALIFY_SKILLS=action-items-to-monday QUALIFY_SKILLS_DIR=<this repo>/drafts cargo test --release --test summary_qualification qualify_the_skill_library -- --ignored --nocapture
    ```
 
-   It runs on `weekly-product-sync` only; add
+   The test build reads the local model from the checkout's own `models/llm`
+   (link it to the app's models folder if it is empty). It runs on
+   `weekly-product-sync` only; add
    `"action-items-to-monday" => vec!["weekly-product-sync", "dipco-s02"]` to
    `tried_on` in that test to also run it on a meeting with no action items.
 4. Pass means: on **Weekly product sync**, three new items in the top group
