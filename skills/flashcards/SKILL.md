@@ -5,6 +5,7 @@ metadata:
   accepts: "meeting"
   document: "Flashcards"
   category: "Learning"
+  tested_with: "local"
   version: "1.0"
   spec: "1"
 ---
