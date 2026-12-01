@@ -7,7 +7,7 @@ metadata:
   tools: "monday__search, monday__create_item, monday__create_update"
   suggested_trigger: "after_meeting"
   category: "Follow-up"
-  version: "0.3"
+  version: "0.9"
   spec: "1"
 ---
 Add this meeting's action items to a monday.com board, one item each.
