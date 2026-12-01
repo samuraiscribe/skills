@@ -15,7 +15,6 @@ or documentation; the arguments marked in each still need a real `tools/list`.
 | Skill | What is not yet known |
 |---|---|
 | [action-items-to-todoist](action-items-to-todoist/SKILL.md) | Nothing beyond qualification: tool names and fields are from Doist's own source. |
-| [action-items-to-monday](action-items-to-monday/SKILL.md) | Whether `mcp.monday.com` offers `search`, `create_item` and `create_update` as monday's open-source toolkit defines them (checked against its source on 30 Nov 2026; monday does not say the hosted server is the same). On the local model against a stand-in server with the toolkit's schemas (30 Nov, six runs) it filed the right items with `"{}"` columns and one update each, and stopped when there was no board; once it searched for a board on a meeting with no action items. Steps below. |
 | [action-items-to-clickup](action-items-to-clickup/SKILL.md) | The task tool's field names beyond `name` and the list id. |
 | [meeting-notes-to-notion](meeting-notes-to-notion/SKILL.md) | Where a page with no `parent` lands. |
 | [call-notes-to-attio](call-notes-to-attio/SKILL.md) | The search, note and task tools' argument names: Attio documents only the tool names. |
@@ -35,6 +34,11 @@ including one where it has nothing to report — and say what you tested in the
 pull request.
 
 ## Qualifying action-items-to-monday
+
+Published on 30 Nov 2026 without this run, at Karl's call, as an exception
+to the rule above: it passed six runs on the local model against a stand-in
+server built from monday's open-source toolkit, but has not met a live board.
+These steps still confirm it; run them with `QUALIFY_SKILLS_DIR=<this repo>/skills`.
 
 It needs a monday.com account. Use a test workspace: every run adds real items.
 
