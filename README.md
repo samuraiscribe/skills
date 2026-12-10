@@ -18,10 +18,12 @@ Skills run with whatever model you've picked in the app. With the built-in model
 | [decision-log](skills/decision-log/SKILL.md) | Adds each meeting's decisions to a running log | After meetings |
 | [sales-call-notes](skills/sales-call-notes/SKILL.md) | Pain points, decision maker, budget, timeline, objections and next step | After sales calls |
 | [lecture-study-guide](skills/lecture-study-guide/SKILL.md) | Concepts, definitions, examples and practice questions from a lecture | Manually |
+| [flashcards](skills/flashcards/SKILL.md) | A deck of question-and-answer flash cards from a lecture or meeting and the slides or handouts saved with it | Manually |
 | [follow-up-email](skills/follow-up-email/SKILL.md) | A follow-up email to the people invited: thanks, what was decided, who does what by when, and next steps | After meetings |
 | [interview-scorecard](skills/interview-scorecard/SKILL.md) | A scorecard for an interview you ran: a rating per area with evidence, strengths, concerns and a suggested recommendation | After interviews |
 | [coach-me](skills/coach-me/SKILL.md) | Honest feedback on how you came across: talk time, listening, questions, clarity, with real moments and what to try next | Manually |
 | [action-items-to-linear](skills/action-items-to-linear/SKILL.md) | Creates a Linear issue for each action item in a meeting (needs the Linear connection) | After meetings |
+| [action-items-to-monday](skills/action-items-to-monday/SKILL.md) | Adds a meeting's action items to a monday.com board, one item each with an update naming the owner (needs the monday.com connection; not yet run against a live board) | After meetings |
 
 ## Connections
 
