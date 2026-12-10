@@ -6,8 +6,8 @@ The app never lists them.
 
 | Skill | What goes wrong on the local model |
 |---|---|
-| [auto-find-tags](auto-find-tags/SKILL.md) | Not run yet: written for `list_tags` and `tag_meeting` (app 0.66.1). Qualify on a meeting with a fitting tag, one with none that fits, and a vault with no tags. |
-| [apply-tags](apply-tags/SKILL.md) | Not run yet: written for `tag_meeting` (app 0.66.1) and `argument-hint` (0.65). Qualify with one tag, two tags, a tag that needs normalizing (`#Client Acme, Weekly`), a tag the app refuses (`a.b`), and no tags given; then once as a processing step with tags in its row's field. |
+| [auto-find-tags](auto-find-tags/SKILL.md) | Ran 9 Dec 2026, three rounds of wording, 48 runs (`qualify_tag_skills`). On the four meetings a tag fits it always found it (32 of 32) and stopped in a vault with no tags, but it adds loose tags: a second, wrong tag in 13 of those 32 (`product`, `lecture`, `sales`), tagged a dinner conversation that fits nothing in 6 of 8 runs, and twice made up a tag not on the list (`client/lumen`). Not fit for the 4B as written; untried on a cloud model. |
+| *apply-tags (removed)* | Ran 9 Dec 2026, three rounds of wording, 56 runs. As a processing step it tagged the meeting right in 7 of 8 runs, but each round's wording broke a case the last had fixed: with no tags given it took the meeting's people as tags or copied its own example; after `a.b` was refused it tagged `a` and `b`; one wording merged `Client-Acme Weekly` into one tag. Splitting and checking tags the user typed is not a model's job, so it was taken out for the app's own **Add tags** processing step, which applies a profile's tags in code (samuraiscribe#644). Tagging in plain words in the chat already works through `tag_meeting`. |
 | *(earlier)* | follow-up-email passed in October 2026 once the app kept a draft that could not be sent as it stands from reaching the user (`draft_email` refuses placeholders, transcript labels, empty sections, the user's own address and addresses not invited). |
 
 These were written for the connections added in October 2026 and have not run
