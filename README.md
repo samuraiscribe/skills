@@ -24,6 +24,7 @@ Skills run with whatever model you've picked in the app. With the built-in model
 | [coach-me](skills/coach-me/SKILL.md) | Honest feedback on how you came across: talk time, listening, questions, clarity, with real moments and what to try next | Manually |
 | [action-items-to-linear](skills/action-items-to-linear/SKILL.md) | Creates a Linear issue for each action item in a meeting (needs the Linear connection) | After meetings |
 | [action-items-to-monday](skills/action-items-to-monday/SKILL.md) | Adds a meeting's action items to a monday.com board, one item each with an update naming the owner (needs the monday.com connection; not yet run against a live board) | After meetings |
+| [auto-find-tags](skills/auto-find-tags/SKILL.md) | Tags a meeting with the tags you already use: the one that best names it, plus its client's or project's tag. Adds nothing when none fits, and never makes up a tag | After meetings |
 
 ## Connections
 
